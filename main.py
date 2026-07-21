@@ -1,7 +1,7 @@
 """
-NAMAN'S 40-DAY ROADMAP TRACKER
+STUDENTS 40-DAY ROADMAP TRACKER
 A personal dashboard for your journey from Python basics 
-to college-ready developer + founder.
+to college-ready developer .
 """
 
 import customtkinter as ctk
@@ -547,7 +547,7 @@ class RoadmapApp(ctk.CTk):
     def __init__(self):
         super().__init__()
         
-        self.title("🚀 Naman's 40-Day Roadmap Tracker")
+        self.title("🚀 your's 40-Day Roadmap Tracker")
         self.geometry("1200x750")
         self.minsize(1000, 650)
         
@@ -582,7 +582,7 @@ class RoadmapApp(ctk.CTk):
         # Subtitle
         subtitle = ctk.CTkLabel(
             self.sidebar,
-            text="Naman Mishra\n40 Days to Greatness",
+            text="your\n40 Days to Greatness",
             font=ctk.CTkFont(size=12),
             text_color="#888"
         )
