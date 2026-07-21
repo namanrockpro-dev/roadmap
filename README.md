@@ -18,23 +18,6 @@ A modern desktop application built with **Python** and **CustomTkinter** that he
 - 💬 Random motivational quotes
 - 🌙 Modern Dark UI powered by CustomTkinter
 
----
-
-## 📷 Preview
-
-> *(Add screenshots here)*
-
-Example:
-
-```
-images/
-├── dashboard.png
-├── roadmap.png
-└── progress.png
-```
-
----
-
 ## 🛠️ Built With
 
 - Python 3.x
